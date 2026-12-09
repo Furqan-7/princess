@@ -126,22 +126,16 @@ export const story = {
    * Each switch below turns one place on or off.
    */
   photos: {
-    files: [
-      "/photos/rida-zaid-1.jpg",
-      "/photos/rida-zaid-2.jpg",
-      "/photos/rida-zaid-3.jpg",
-      "/photos/rida-zaid-4.jpg",
-      "/photos/rida-zaid-5.jpg",
-    ],
+    files: [] as string[],
     /** Each memory card shows a photo (they're used in order, repeating if there are fewer than 10). */
-    onCards: true,
+    onCards: false,
     /** The easel paints the first photo instead of the cartoon portrait. */
-    onEasel: true,
+    onEasel: false,
     /** A photo wall after the letter, before the fireworks. */
-    galleryAtEnd: true,
+    galleryAtEnd: false,
     galleryTitle: "Our little moments",
     /** Framed photos hang on the front of the castle. */
-    inCastle: true,
+    inCastle: false,
   },
 };
 
